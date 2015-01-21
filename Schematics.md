@@ -1,0 +1,2 @@
+[![](https://raw.githubusercontent.com/TomWhitwell/TuringMixExpander/master/Collateral/VME%20Rev2%20Schematic.png)](https://github.com/TomWhitwell/TuringMixExpander/raw/master/Collateral/VME%20Rev2%20Schematic.pdf)  
+Click for full sized PDF  

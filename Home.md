@@ -1,6 +1,5 @@
 [![](http://photos-c.ak.instagram.com/hphotos-ak-xfa1/t51.2885-15/10838597_923560390990306_1378375982_n.jpg)](http://videos-a-3.ak.instagram.com/hphotos-ak-xaf1/t50.2886-16/10831383_915037405176003_1048466871_n.mp4)
 
-![](http://musicthing.co.uk/modular/wp-content/uploads/2013/10/mtm-logo_200.png)
 ##Building the module 
 1. [[Parts List|BOM---Parts-List]]
 1. [[Building the module|Building-the-module]]

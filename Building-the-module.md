@@ -1,1 +1,13 @@
-To Come
+##Populate the PCB  
+- This is a straightforward build  
+- Add the vactrols LAST, after the resistor networks.  
+
+
+##Lasercut Panels  
+I used a black lasercut panel for my build.  
+
+The artwork is in this repository: 
+[Artwork PDF](https://github.com/TomWhitwell/TuringMixExpander/raw/master/Hardware/TME_panel.pdf)  
+[Artwork Illustrator File](https://github.com/TomWhitwell/TuringMixExpander/raw/master/Hardware/TME_panel_outlines.ai)  
+
+The illustrator file is in layers, you'll need to re-colour layers to match the requirements of your own laser cutting house.     

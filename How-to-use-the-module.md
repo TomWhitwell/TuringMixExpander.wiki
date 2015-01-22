@@ -1,4 +1,7 @@
 ##Installation  
+
+#Do not connect this module to your power supply
+
 - This module is normally attached to the GATES output of the Turing Machine backpack.  
 - It REPLACES the Voltages expander. You cannot connect three expanders to a normal backpack. I've never tried it, but it might be possible to somehow connect three modules to one backpack (perhaps using a hacked ribbon cable?). If you try this, consider replacing the Polyfuse in the backpack with a higher-rated fuse; you'd be running 32 LEDs a times. You could also short circuit the Polyfuse, if you're brave and careful about reverse polarity.  
 - Feel free to try this module on the PULSES output of the backpack for a blippier effect.  

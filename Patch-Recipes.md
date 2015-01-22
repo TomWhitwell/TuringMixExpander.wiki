@@ -1,9 +1,12 @@
 ##Feedback  
 - The module gets fun when you start feeding it back  
-- Using a mult or Stackable, send an output channel both to the audio output and into a sound-modifying module - reverb, delay, filter. Take the output of that module back into an input, and you have a feedback loop, controlled by the Turing Machine patterns. Turn everything up, then scale back to a controllable point. Experiment with the clock speed running the Turing; sometimes it takes a while for feedback to build up, so slow patterns are more effective. 
+- Using a mult or Stackable, send an output channel both to the audio output and into a sound-modifying module - reverb, delay, filter. 
+- Take the output of that module back into an input, and you have a feedback loop, controlled by the Turing Machine patterns. 
+- Turn everything up, then scale back to a controllable point. 
+- Experiment with the clock speed running the Turing; sometimes it takes a while for feedback to build up, so slow patterns can be more effective. 
 
 ##Rhythmic FM Feedback 
-- Patch 1 x sequencer, 1 x LFO and 2 x oscillators (start with sines) to the inputs  
+- Patch 1 x main Turing CV output, 1 x Turing Noise and 2 x oscillators (start with sines) to the inputs  
 - Patch the outputs to v/oct inputs on the two oscillators  
 - Patch the oscillator outputs to your audio outputs  
 - Tune for rhythmic cross-modulating chaos  

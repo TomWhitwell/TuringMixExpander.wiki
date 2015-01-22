@@ -1,6 +1,6 @@
 ##Parts List  
 
-This is a pretty simple module with mainly standard modular parts. The vactrols are rather expensive, and the resistor networks are non-standard (but not hard to find).    
+This is a pretty simple module with mainly standard modular parts. The vactrols are rather expensive, and the resistor networks are non-ubiquitous (but not hard to find).    
 
 1 x Ribbon cable with 8x2 sockets at both ends (you can use a standard Doepfer power cable)   
 6 x Erthenvar / Thonk PJ301BM sockets    

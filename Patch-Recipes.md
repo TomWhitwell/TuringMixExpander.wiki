@@ -8,7 +8,7 @@
 ##Rhythmic FM Feedback 
 - Patch 1 x main Turing CV output, 1 x Turing Noise and 2 x oscillators (start with sines) to the inputs  
 - Patch the outputs to v/oct inputs on the two oscillators  
-- Patch the oscillator outputs to your audio outputs  
+- Mult the oscillator outputs to your audio outputs  
 - Tune for rhythmic cross-modulating chaos  
 
 ##Stereo Wave Sequencing  

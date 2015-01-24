@@ -10,6 +10,7 @@
 - Patch the outputs to v/oct inputs on the two oscillators  
 - Mult the oscillator outputs to your audio outputs  
 - Tune for rhythmic cross-modulating chaos  
+- Here's a demo of this patch: https://www.youtube.com/watch?v=xf4IhIy3am4  
 
 ##Stereo Wave Sequencing  
 - Put 4 x different waveform outputs from one oscillator into the inputs

@@ -6,6 +6,8 @@ Rev 3 OSH Park Build Notes
 - PCB has no values on silkscreen 
 - Test build with 1.5K led resistors 
 - Smaller resistor footprint is much neater 
+- Top 2 channels = log, bottom two = linear  
+- Jumper is inverted - STRIP AT TOP 
 
 
 ##Lasercut Panels  

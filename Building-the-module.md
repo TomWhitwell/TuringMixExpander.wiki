@@ -2,6 +2,11 @@
 - This is a straightforward build  
 - Add the vactrols LAST, after the resistor networks.  
 
+Rev 3 OSH Park Build Notes 
+- PCB has no values on silkscreen 
+- Test build with 1.5K led resistors 
+- Smaller resistor footprint is much neater 
+
 
 ##Lasercut Panels  
 I used a black lasercut panel for my build.  

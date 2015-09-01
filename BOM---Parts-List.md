@@ -10,11 +10,11 @@ This is a pretty simple module with mainly standard modular parts. The vactrols 
 1 x TL074 Op Amp  
 1 x 8 pin IC socket  
 1 x 14 pin IC socket  
-2 x 47k Resistors
-4 x 10k Resistors
-2 x 1k Resistors
+2 x 47k Resistors  
+4 x 10k Resistors  
+2 x 1k Resistors  
 8 x 2k Resistors
-2 x 100nF Caps 
+2 x 100nF Caps  
 4 x Alpha Vertical Pots (I use 50k Linear, but 25k, 100k would work fine and Log pots might also work)  
 1 x 8x2 Pin Header (Mouser part 649-67997-216HLF)  
  

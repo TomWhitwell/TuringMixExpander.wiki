@@ -1,6 +1,7 @@
 ##Populate the PCB  
 - This is a straightforward build  
 - Add the vactrols LAST, after the resistor networks.  
+- Detailed step by step [Thonk build document is here](https://www.thonk.co.uk/shop/vactrol-mix/).
 
 Rev 3 OSH Park Build Notes 
 - PCB has no values on silkscreen 

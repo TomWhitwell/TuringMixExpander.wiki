@@ -1,4 +1,4 @@
-###Voltage Controlled Electro-Optical Mixer  
+### Voltage Controlled Electro-Optical Mixer  
 
 This text and the schematics were taken from the old Wiard DIY pages. This module was described as Exquisite Corpse / Cadavre Exquis, inspired by the [surrealist game](http://en.wikipedia.org/wiki/Exquisite_corpse).  
 
